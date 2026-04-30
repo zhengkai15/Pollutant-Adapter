@@ -1,15 +1,14 @@
-# FuXi-PA
-CAMS全球大气污染物预报模型 |FuXi-AP: Meteorology–Pollution Decoupling Enables
-Robust Global Air Quality Forecasting
+# PA
+CAMS全球大气污染物预报模型 |PA: Meteorology–Pollution Decoupling Enables
 
 ## 项目简介
-FuXi-PA 是基于**CAMS（Copernicus Atmosphere Monitoring Service）**数据训练的全球大气污染物预报模型，采用 ONNX 格式部署，支持 GPU/CPU 高性能推理。
+PA 是基于**CAMS（Copernicus Atmosphere Monitoring Service）**数据训练的全球大气污染物预报模型，采用 ONNX 格式部署，支持 GPU/CPU 高性能推理。
 
 模型可预报**全球格点**的多种关键大气污染物（PM1/PM2.5/PM10、臭氧、一氧化碳、氮氧化物、二氧化硫、氨气、黑碳等），同时融合气象要素辅助预报，支持最长**120小时（10步×12小时）**滚动预报，并自动计算各预报步的加权 RMSE 精度指标。
 
 ## 项目结构
 ```
-FuXi-PA/
+PA/
 ├── data/            # 存放输入的 CAMS ZARR 格式数据
 ├── model/           # 模型文件目录
 │   ├── model.data   # 模型参数文件
