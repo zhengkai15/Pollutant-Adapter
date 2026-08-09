@@ -1,5 +1,5 @@
 # PA
-CAMS全球大气污染物预报模型PA: Meteorology–Pollution Decoupling Enables
+CAMS全球大气污染物预报模型
 
 ## 项目简介
 PA 是基于**CAMS（Copernicus Atmosphere Monitoring Service）**数据训练的全球大气污染物预报模型，采用 ONNX 格式部署，支持 GPU/CPU 高性能推理, [model](https://drive.google.com/drive/folders/1OS7YCLwHlPSNZpM4Rs5G5dlEdEbWEmPx?usp=drive_link)。
